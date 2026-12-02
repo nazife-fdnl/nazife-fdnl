@@ -1,3 +1,5 @@
+👋 Hi, I'm Nazife — a 4th-year Computer Engineering student in Istanbul, looking for AI/data & mobile internships.
+
 # Merhaba, ben Nazife 👋
 
 İstanbul Nişantaşı Üniversitesi'nde **Bilgisayar Mühendisliği** okuyorum (2023 – 2027). Veriyle çalışan, gerçek bir işe yarayan yazılımlar geliştirmeyi seviyorum: web uygulamaları, mobil uygulamalar, veri analizi ve makine öğrenmesi.
@@ -10,11 +12,11 @@
 
 | Proje | Ne yapıyor | Teknolojiler |
 |---|---|---|
-| **El Ele** · [canlı site](https://el-ele.vercel.app) | Afet anında yardım talebi oluşturanları en yakın gönüllülerle eşleştiren platform. Web sürümü ve Google Play'de yayında olan mobil uygulaması var. | Next.js, React Native (Expo), TypeScript, Supabase |
-| [**Son Fener**](https://github.com/nazife-fdnl/son-fener) · [tarayıcıda oyna](https://nazife-fdnl.github.io/son-fener-web/) | İklim değişikliği ve okyanuslar temalı eğitici oyun: deniz feneri ol, gemileri karanlıkta limana ulaştır. | Godot 4, GDScript, shader |
+| [**El Ele**](https://github.com/nazife-fdnl/el-ele) · [canlı site](https://el-ele.vercel.app) · [Google Play](https://play.google.com/store/apps/details?id=com.elele.deprem) | Afet anında yardım talebi oluşturanları en yakın gönüllülerle eşleştiren platform. Web sürümü ve Google Play'de yayında olan mobil uygulaması var. | Next.js, React Native (Expo), TypeScript, Supabase |
+| [**Son Fener**](https://github.com/nazife-fdnl/son-fener) · [tarayıcıda oyna](https://nazife-fdnl.github.io/son-fener-web/) | İklim değişikliği ve okyanuslar temalı eğitici oyun: deniz feneri ol, gemileri karanlıkta limana ulaştır. 🏆 Game Jam ilk 10 (250 proje) | Godot 4, GDScript, shader |
 | [**Kamera Uygulamaları**](https://github.com/nazife-fdnl/kamera-uygulamalari) | Laptop kamerasıyla çalışan uygulamalar: duruş ve göz sağlığını izleyen masa başı sağlık asistanı, el hareketiyle bilgisayar kumandası, havada çizim, yüzle oynanan oyunlar. | Python, MediaPipe, OpenCV |
 | [**Bilet Sistemi**](https://github.com/nazife-fdnl/bilet-sistemi) | Etkinlik bilet satış ve rezervasyon sistemi; Factory Method, Composite, Decorator, Strategy ve State tasarım kalıplarıyla. | Python, OOP |
-| **Deskora** | Çalışma alanı aksesuarları e-ticaret sitesi; yapay zekâ destekli ürün önerisi ve yönetim paneli. | Node.js, Express, SQLite, Gemini API |
+| **Deskora** (özel repo) | Çalışma alanı aksesuarları e-ticaret sitesi; yapay zekâ destekli ürün önerisi ve yönetim paneli. | Node.js, Express, SQLite, Gemini API |
 | [**SkillUp**](https://github.com/nazife-fdnl/skillup-demo) | Kişisel gelişim ve sertifika takip platformu demosu. | HTML, CSS, JavaScript |
 | [**İşletim Sistemleri Ödevi**](https://github.com/nazife-fdnl/IsletimSistemleri_Odev) | FCFS, SJF, Priority ve Round Robin CPU zamanlama algoritmalarının simülasyonu. | Python |
 
