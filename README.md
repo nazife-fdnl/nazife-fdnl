@@ -31,5 +31,5 @@
 ## 📫 İletişim
 
 - 🌐 [Kişisel sitem](https://nazife-fdnl.github.io/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/nazife-fidanol-6a28662b1)
+- 💼 [LinkedIn](https://www.linkedin.com/in/nazifefidanol)
 - ✉️ nazifefidanol34@gmail.com
