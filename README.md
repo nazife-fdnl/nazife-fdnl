@@ -28,6 +28,6 @@
 
 ## 📫 İletişim
 
-- 🌐 [Kişisel sitem](https://nazife-fdnl.github.io/nazife-fidanol-site/)
+- 🌐 [Kişisel sitem](https://nazife-fdnl.github.io/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/nazife-fidanol-6a28662b1)
 - ✉️ nazifefidanol34@gmail.com
