@@ -5,7 +5,7 @@
 İstanbul Nişantaşı Üniversitesi'nde **Bilgisayar Mühendisliği** okuyorum (2023 – 2027). Veriyle çalışan, gerçek bir işe yarayan yazılımlar geliştirmeyi seviyorum: web uygulamaları, mobil uygulamalar, veri analizi ve makine öğrenmesi.
 
 - 🌱 Şu an yapay zekâ ve veri odaklı bir ekipte **staj** fırsatı arıyorum
-- 🤝 Açık Kaynak ve Yazılım Kulübü yönetim kurulundayım; 50+ katılımcılı Git ve sürüm kontrolü atölyeleri düzenliyorum
+- 🤝 2023–2025 yılları arasında Açık Kaynak ve Yazılım Kulübü yönetim kurulunda yer aldım; 50+ katılımcılı Git ve sürüm kontrolü atölyeleri düzenledim
 - 📜 Sertifikalar: Yapay Zekâya Giriş (NVIDIA), Veri Analizi (LemonRocks), Mobil Uygulama Geliştirme (Easyapp)
 
 ## 🚀 Öne çıkan projeler
